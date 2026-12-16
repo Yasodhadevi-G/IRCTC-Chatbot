@@ -6,7 +6,8 @@ import time
 st.set_page_config(page_title="IRCTC AI", page_icon="🚆", layout="wide")
 
 # ── API KEY ───────────────────────────────────────────────
-API_KEY = "AIzaSyD2dTxpYUlrvVbpIEG_d3t9J0s-a5dST_c"
+API_KEY = st.secrets["GEMINI_API_KEY"]
+
 client = genai.Client(api_key=API_KEY)
 
 # ── CSS (FULL VISIBILITY + CHATGPT STYLE) ─────────────────
